@@ -1,0 +1,951 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-28T17:24:49+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-28T17:24:49+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001344 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001344 --output ./derivatives bash './code/run.sh' '.' '001344' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001344/draft/dandiset.yaml?versionId=19AWRQqFSqlPYDhhmfERVvgJDLOaddXd'"...
+2026-12-28T17:24:49+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001344 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/participants.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/samples.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-A1injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-A1injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/README.txt (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide1section9A1_acq-10x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide1section9A1_acq-10x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide2section4MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220323/micr/sub-DN220323_sample-slide2section4MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220324/micr/sub-DN220324_sample-A2injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220324/micr/sub-DN220324_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220324/micr/sub-DN220324_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220324/micr/sub-DN220324_sample-slide1section12A2_acq-10x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220324/micr/sub-DN220324_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220324/micr/sub-DN220324_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220324/micr/sub-DN220324_sample-slide1section12A2_acq-10x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220324/micr/sub-DN220324_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220324/micr/sub-DN220324_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220324/micr/sub-DN220324_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220324/micr/sub-DN220324_sample-A2injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220324/micr/sub-DN220324_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220324/micr/sub-DN220324_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220324/micr/sub-DN220324_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220324/micr/sub-DN220324_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-DN220324/micr/sub-DN220324_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-A2injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section11A2_acq-10x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section15MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-A2injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section15MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section5MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section5MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section11A2_acq-10x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-A2injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190801/micr/sub-HK190801_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section12A2_acq-10x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-A2injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section4MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section5MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section4MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section5MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section12A2_acq-10x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804/micr/sub-HK190804_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-A1injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section10MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section10MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section11MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section12MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section11MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section13MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section12MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section13MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section14MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section14MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-A1injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section3MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section4MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section5MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section4MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section3MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section5MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section6MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section7MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section6MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section8A1_acq-10x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section7MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section8MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section9MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section8MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-A2injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section9MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-section12A2_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-section12A2_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-A2injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-section15MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-section15MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190914/micr/sub-HK190914_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-A1injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section13A1_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-A1injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section13A1_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-A2injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190917B/micr/sub-HK190917B_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section10MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section10MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section11MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section11MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section12A2_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section12A2_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section12MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK190804B/micr/sub-HK190804B_sample-section8A1_acq-10x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-A2injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section13MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section12MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section14MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section13MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section15MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section14MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section16MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section15MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section8MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section16MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section9MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section8MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006/micr/sub-HK191006_sample-A2injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006/micr/sub-HK191006_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191004/micr/sub-HK191004_sample-section9MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006/micr/sub-HK191006_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006/micr/sub-HK191006_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006/micr/sub-HK191006_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006/micr/sub-HK191006_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006/micr/sub-HK191006_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006/micr/sub-HK191006_sample-section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006/micr/sub-HK191006_sample-section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006/micr/sub-HK191006_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006/micr/sub-HK191006_sample-A2injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006/micr/sub-HK191006_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006/micr/sub-HK191006_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006/micr/sub-HK191006_sample-section9A2_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006/micr/sub-HK191006_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006/micr/sub-HK191006_sample-section9A2_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006/micr/sub-HK191006_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006/micr/sub-HK191006_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006B/micr/sub-HK191006B_sample-A1injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006B/micr/sub-HK191006B_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006B/micr/sub-HK191006B_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006B/micr/sub-HK191006B_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006B/micr/sub-HK191006B_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006B/micr/sub-HK191006B_sample-section12A1_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006B/micr/sub-HK191006B_sample-section12A1_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006B/micr/sub-HK191006B_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006B/micr/sub-HK191006B_sample-A1injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006B/micr/sub-HK191006B_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006B/micr/sub-HK191006B_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006B/micr/sub-HK191006B_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006B/micr/sub-HK191006B_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006B/micr/sub-HK191006B_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006B/micr/sub-HK191006B_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006B/micr/sub-HK191006B_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006B/micr/sub-HK191006B_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-A1injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191006B/micr/sub-HK191006B_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-section11A1_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-section11A1_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-A1injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-A2injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK191007/micr/sub-HK191007_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-A2injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-slide1section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-slide1section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-slide2section1A2_acq-10x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-slide2section1A2_acq-10x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210603/micr/sub-HK210603_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-A1injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-A1injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide3section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide3section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide3section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide3section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide3section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide3section9A1_acq-10x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide3section9A1_acq-10x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide3section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide3section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210604/micr/sub-HK210604_sample-slide3section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-A2injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-A2injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide2section1A2_acq-10x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide2section1A2_acq-10x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-A1injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210610/micr/sub-HK210610_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide1section10A1_acq-10x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide1section10A1_acq-10x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-A1injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide1section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide1section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-HK210611/micr/sub-HK210611_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-A2injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section10MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section10MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section11A2_acq-10x_stain-DAPIandAlexa488andtdTomato_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section11A2_acq-10x_stain-DAPIandAlexa488andtdTomato_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-A2injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section4MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section5MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section4MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section5MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section6MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section7MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section7MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section6MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section9MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section8MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section8MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-A1injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-KO220210/micr/sub-KO220210_sample-slide2section9MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-A1injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-slide2section2A1_acq-10x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-A2injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-A2injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section10A2_acq-10x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section10A2_acq-10x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section4MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section4MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section5MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section5MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-A1injectionsite_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018/micr/sub-MG221018_sample-slide2section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-slide3section1A1_acq-10x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-slide3section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-A1injectionsite_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-slide3section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-slide3section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-slide3section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-slide3section4MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-slide3section1A1_acq-10x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-slide3section5MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG220818/micr/sub-MG220818_sample-slide2section2A1_acq-10x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-slide3section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-slide3section4MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-slide3section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-slide3section5MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-slide3section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-slide3section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-slide3section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-slide3section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-slide3section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001344/sub-MG221018B/micr/sub-MG221018B_sample-slide3section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif (file) [registered URL]
+action summary:
+  fromkey (ok: 422)
+Registered 422 of 422 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001344 (--missing-file-content=stream, -J 8) ===
+2026-12-28 17:24:55,878 [    INFO] Validating 422 files
+2026-12-28 17:24:56,120 [ WARNING] No BIDS reference root provided.
+2026-12-28 17:24:56,120 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-28 17:24:56,198 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-28 17:24:56,198 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-28 17:24:57,576 [    INFO] [1/422] participants.tsv: 1 issue
+2026-12-28 17:24:57,637 [    INFO] [2/422] samples.tsv: OK
+2026-12-28 17:24:57,701 [    INFO] [3/422] README.txt: OK
+2026-12-28 17:24:57,764 [    INFO] [4/422] dataset_description.json: 4138 issues
+2026-12-28 17:24:57,829 [    INFO] [5/422] sub-MG220818/micr/sub-MG220818_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:24:57,893 [    INFO] [6/422] sub-MG220818/micr/sub-MG220818_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:24:57,960 [    INFO] [7/422] sub-MG220818/micr/sub-MG220818_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:24:58,024 [    INFO] [8/422] sub-MG220818/micr/sub-MG220818_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:24:58,089 [    INFO] [9/422] sub-MG220818/micr/sub-MG220818_sample-slide2section2A1_acq-10x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:24:58,154 [    INFO] [10/422] sub-MG220818/micr/sub-MG220818_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:24:58,216 [    INFO] [11/422] sub-MG220818/micr/sub-MG220818_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:24:58,279 [    INFO] [12/422] sub-MG220818/micr/sub-MG220818_sample-A1injectionsite_BF.tif: 16 issues
+2026-12-28 17:24:58,343 [    INFO] [13/422] sub-MG220818/micr/sub-MG220818_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:24:58,408 [    INFO] [14/422] sub-MG220818/micr/sub-MG220818_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:24:58,470 [    INFO] [15/422] sub-MG220818/micr/sub-MG220818_sample-A1injectionsite_BF.json: 1 issue
+2026-12-28 17:24:58,533 [    INFO] [16/422] sub-MG220818/micr/sub-MG220818_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:24:58,598 [    INFO] [17/422] sub-MG220818/micr/sub-MG220818_sample-slide2section2A1_acq-10x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:24:58,662 [    INFO] [18/422] sub-MG220818/micr/sub-MG220818_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:24:58,722 [    INFO] [19/422] sub-MG220818/micr/sub-MG220818_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:24:58,785 [    INFO] [20/422] sub-MG220818/micr/sub-MG220818_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:24:58,849 [    INFO] [21/422] sub-MG220818/micr/sub-MG220818_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:24:58,909 [    INFO] [22/422] sub-MG220818/micr/sub-MG220818_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:24:58,970 [    INFO] [23/422] sub-MG220818/micr/sub-MG220818_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:24:59,028 [    INFO] [24/422] sub-MG220818/micr/sub-MG220818_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:24:59,089 [    INFO] [25/422] sub-HK190804B/micr/sub-HK190804B_sample-section8A1_acq-10x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:24:59,150 [    INFO] [26/422] sub-HK190804B/micr/sub-HK190804B_sample-section13MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:24:59,210 [    INFO] [27/422] sub-HK190804B/micr/sub-HK190804B_sample-section5MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:24:59,273 [    INFO] [28/422] sub-HK190804B/micr/sub-HK190804B_sample-section7MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:24:59,335 [    INFO] [29/422] sub-HK190804B/micr/sub-HK190804B_sample-section5MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:24:59,397 [    INFO] [30/422] sub-HK190804B/micr/sub-HK190804B_sample-A1injectionsite_BF.json: 1 issue
+2026-12-28 17:24:59,462 [    INFO] [31/422] sub-HK190804B/micr/sub-HK190804B_sample-section11MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:24:59,526 [    INFO] [32/422] sub-HK190804B/micr/sub-HK190804B_sample-A1injectionsite_BF.tif: 16 issues
+2026-12-28 17:24:59,595 [    INFO] [33/422] sub-HK190804B/micr/sub-HK190804B_sample-section10MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:24:59,659 [    INFO] [34/422] sub-HK190804B/micr/sub-HK190804B_sample-section3MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:24:59,723 [    INFO] [35/422] sub-HK190804B/micr/sub-HK190804B_sample-section9MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:24:59,787 [    INFO] [36/422] sub-HK190804B/micr/sub-HK190804B_sample-section14MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:24:59,851 [    INFO] [37/422] sub-HK190804B/micr/sub-HK190804B_sample-section12MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:24:59,919 [    INFO] [38/422] sub-HK190804B/micr/sub-HK190804B_sample-section7MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:24:59,984 [    INFO] [39/422] sub-HK190804B/micr/sub-HK190804B_sample-section8MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:25:00,055 [    INFO] [40/422] sub-HK190804B/micr/sub-HK190804B_sample-section8MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:25:00,122 [    INFO] [41/422] sub-HK190804B/micr/sub-HK190804B_sample-section12MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:25:00,189 [    INFO] [42/422] sub-HK190804B/micr/sub-HK190804B_sample-section14MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:25:00,255 [    INFO] [43/422] sub-HK190804B/micr/sub-HK190804B_sample-section10MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:25:00,322 [    INFO] [44/422] sub-HK190804B/micr/sub-HK190804B_sample-section9MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:25:00,387 [    INFO] [45/422] sub-HK190804B/micr/sub-HK190804B_sample-section4MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:25:00,452 [    INFO] [46/422] sub-HK190804B/micr/sub-HK190804B_sample-section6MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:25:00,515 [    INFO] [47/422] sub-HK190804B/micr/sub-HK190804B_sample-section6MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:25:00,583 [    INFO] [48/422] sub-HK190804B/micr/sub-HK190804B_sample-section8A1_acq-10x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:00,648 [    INFO] [49/422] sub-HK190804B/micr/sub-HK190804B_sample-section11MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:25:00,713 [    INFO] [50/422] sub-HK190804B/micr/sub-HK190804B_sample-section4MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:25:00,776 [    INFO] [51/422] sub-HK190804B/micr/sub-HK190804B_sample-section13MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:25:00,844 [    INFO] [52/422] sub-HK190804B/micr/sub-HK190804B_sample-section3MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:25:00,912 [    INFO] [53/422] sub-HK191007/micr/sub-HK191007_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:00,975 [    INFO] [54/422] sub-HK191007/micr/sub-HK191007_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:01,039 [    INFO] [55/422] sub-HK191007/micr/sub-HK191007_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:01,109 [    INFO] [56/422] sub-HK191007/micr/sub-HK191007_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:01,179 [    INFO] [57/422] sub-HK191007/micr/sub-HK191007_sample-A1injectionsite_BF.tif: 16 issues
+2026-12-28 17:25:01,247 [    INFO] [58/422] sub-HK191007/micr/sub-HK191007_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:01,313 [    INFO] [59/422] sub-HK191007/micr/sub-HK191007_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:01,377 [    INFO] [60/422] sub-HK191007/micr/sub-HK191007_sample-section11A1_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:01,444 [    INFO] [61/422] sub-HK191007/micr/sub-HK191007_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:01,507 [    INFO] [62/422] sub-HK191007/micr/sub-HK191007_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:01,571 [    INFO] [63/422] sub-HK191007/micr/sub-HK191007_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:01,638 [    INFO] [64/422] sub-HK191007/micr/sub-HK191007_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:01,703 [    INFO] [65/422] sub-HK191007/micr/sub-HK191007_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:01,769 [    INFO] [66/422] sub-HK191007/micr/sub-HK191007_sample-A1injectionsite_BF.json: 1 issue
+2026-12-28 17:25:01,831 [    INFO] [67/422] sub-HK191007/micr/sub-HK191007_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:01,896 [    INFO] [68/422] sub-HK191007/micr/sub-HK191007_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:01,961 [    INFO] [69/422] sub-HK191007/micr/sub-HK191007_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:02,024 [    INFO] [70/422] sub-HK191007/micr/sub-HK191007_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:02,086 [    INFO] [71/422] sub-HK191007/micr/sub-HK191007_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:02,149 [    INFO] [72/422] sub-HK191007/micr/sub-HK191007_sample-section11A1_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:02,214 [    INFO] [73/422] sub-HK210611/micr/sub-HK210611_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:02,276 [    INFO] [74/422] sub-HK210611/micr/sub-HK210611_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:02,339 [    INFO] [75/422] sub-HK210611/micr/sub-HK210611_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:02,403 [    INFO] [76/422] sub-HK210611/micr/sub-HK210611_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:02,468 [    INFO] [77/422] sub-HK210611/micr/sub-HK210611_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:02,530 [    INFO] [78/422] sub-HK210611/micr/sub-HK210611_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:02,594 [    INFO] [79/422] sub-HK210611/micr/sub-HK210611_sample-slide1section10A1_acq-10x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:02,658 [    INFO] [80/422] sub-HK210611/micr/sub-HK210611_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:02,722 [    INFO] [81/422] sub-HK210611/micr/sub-HK210611_sample-slide1section10A1_acq-10x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:02,785 [    INFO] [82/422] sub-HK210611/micr/sub-HK210611_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:02,846 [    INFO] [83/422] sub-HK210611/micr/sub-HK210611_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:02,908 [    INFO] [84/422] sub-HK210611/micr/sub-HK210611_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:02,971 [    INFO] [85/422] sub-HK210611/micr/sub-HK210611_sample-slide1section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:03,033 [    INFO] [86/422] sub-HK210611/micr/sub-HK210611_sample-A1injectionsite_BF.json: 1 issue
+2026-12-28 17:25:03,097 [    INFO] [87/422] sub-HK210611/micr/sub-HK210611_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:03,158 [    INFO] [88/422] sub-HK210611/micr/sub-HK210611_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:03,220 [    INFO] [89/422] sub-HK210611/micr/sub-HK210611_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:03,282 [    INFO] [90/422] sub-HK210611/micr/sub-HK210611_sample-A1injectionsite_BF.tif: 16 issues
+2026-12-28 17:25:03,346 [    INFO] [91/422] sub-HK210611/micr/sub-HK210611_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:03,408 [    INFO] [92/422] sub-HK210611/micr/sub-HK210611_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:03,468 [    INFO] [93/422] sub-HK210611/micr/sub-HK210611_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:03,527 [    INFO] [94/422] sub-HK210611/micr/sub-HK210611_sample-slide1section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:03,594 [    INFO] [95/422] sub-HK190804/micr/sub-HK190804_sample-section4MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:03,658 [    INFO] [96/422] sub-HK190804/micr/sub-HK190804_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:03,718 [    INFO] [97/422] sub-HK190804/micr/sub-HK190804_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:03,779 [    INFO] [98/422] sub-HK190804/micr/sub-HK190804_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:03,840 [    INFO] [99/422] sub-HK190804/micr/sub-HK190804_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:03,903 [    INFO] [100/422] sub-HK190804/micr/sub-HK190804_sample-section5MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:03,964 [    INFO] [101/422] sub-HK190804/micr/sub-HK190804_sample-A2injectionsite_BF.json: 1 issue
+2026-12-28 17:25:04,025 [    INFO] [102/422] sub-HK190804/micr/sub-HK190804_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:04,089 [    INFO] [103/422] sub-HK190804/micr/sub-HK190804_sample-section12A2_acq-10x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:04,155 [    INFO] [104/422] sub-HK190804/micr/sub-HK190804_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:04,221 [    INFO] [105/422] sub-HK190804/micr/sub-HK190804_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:04,283 [    INFO] [106/422] sub-HK190804/micr/sub-HK190804_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:04,346 [    INFO] [107/422] sub-HK190804/micr/sub-HK190804_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:04,410 [    INFO] [108/422] sub-HK190804/micr/sub-HK190804_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:04,478 [    INFO] [109/422] sub-HK190804/micr/sub-HK190804_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:04,542 [    INFO] [110/422] sub-HK190804/micr/sub-HK190804_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:04,606 [    INFO] [111/422] sub-HK190804/micr/sub-HK190804_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:04,669 [    INFO] [112/422] sub-HK190804/micr/sub-HK190804_sample-section4MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:04,734 [    INFO] [113/422] sub-HK190804/micr/sub-HK190804_sample-section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:04,796 [    INFO] [114/422] sub-HK190804/micr/sub-HK190804_sample-section12A2_acq-10x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:04,860 [    INFO] [115/422] sub-HK190804/micr/sub-HK190804_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:04,925 [    INFO] [116/422] sub-HK190804/micr/sub-HK190804_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:04,989 [    INFO] [117/422] sub-HK190804/micr/sub-HK190804_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:05,052 [    INFO] [118/422] sub-HK190804/micr/sub-HK190804_sample-section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:05,114 [    INFO] [119/422] sub-HK190804/micr/sub-HK190804_sample-A2injectionsite_BF.tif: 16 issues
+2026-12-28 17:25:05,178 [    INFO] [120/422] sub-HK190804/micr/sub-HK190804_sample-section5MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:05,246 [    INFO] [121/422] sub-HK210604/micr/sub-HK210604_sample-A1injectionsite_BF.json: 1 issue
+2026-12-28 17:25:05,311 [    INFO] [122/422] sub-HK210604/micr/sub-HK210604_sample-slide3section9A1_acq-10x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:05,375 [    INFO] [123/422] sub-HK210604/micr/sub-HK210604_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:05,449 [    INFO] [124/422] sub-HK210604/micr/sub-HK210604_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:05,528 [    INFO] [125/422] sub-HK210604/micr/sub-HK210604_sample-slide3section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:05,596 [    INFO] [126/422] sub-HK210604/micr/sub-HK210604_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:05,663 [    INFO] [127/422] sub-HK210604/micr/sub-HK210604_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:05,728 [    INFO] [128/422] sub-HK210604/micr/sub-HK210604_sample-slide3section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:05,791 [    INFO] [129/422] sub-HK210604/micr/sub-HK210604_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:05,853 [    INFO] [130/422] sub-HK210604/micr/sub-HK210604_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:05,919 [    INFO] [131/422] sub-HK210604/micr/sub-HK210604_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:05,981 [    INFO] [132/422] sub-HK210604/micr/sub-HK210604_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:06,044 [    INFO] [133/422] sub-HK210604/micr/sub-HK210604_sample-slide3section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:06,106 [    INFO] [134/422] sub-HK210604/micr/sub-HK210604_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:06,167 [    INFO] [135/422] sub-HK210604/micr/sub-HK210604_sample-slide3section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:06,234 [    INFO] [136/422] sub-HK210604/micr/sub-HK210604_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:06,299 [    INFO] [137/422] sub-HK210604/micr/sub-HK210604_sample-slide3section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:06,364 [    INFO] [138/422] sub-HK210604/micr/sub-HK210604_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:06,427 [    INFO] [139/422] sub-HK210604/micr/sub-HK210604_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:06,488 [    INFO] [140/422] sub-HK210604/micr/sub-HK210604_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:06,552 [    INFO] [141/422] sub-HK210604/micr/sub-HK210604_sample-A1injectionsite_BF.tif: 16 issues
+2026-12-28 17:25:06,617 [    INFO] [142/422] sub-HK210604/micr/sub-HK210604_sample-slide3section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:06,681 [    INFO] [143/422] sub-HK210604/micr/sub-HK210604_sample-slide3section9A1_acq-10x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:06,743 [    INFO] [144/422] sub-HK210604/micr/sub-HK210604_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:06,808 [    INFO] [145/422] sub-HK210604/micr/sub-HK210604_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:06,871 [    INFO] [146/422] sub-HK210604/micr/sub-HK210604_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:06,936 [    INFO] [147/422] sub-HK210604/micr/sub-HK210604_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:07,000 [    INFO] [148/422] sub-HK210604/micr/sub-HK210604_sample-slide3section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:07,062 [    INFO] [149/422] sub-HK210604/micr/sub-HK210604_sample-slide3section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:07,125 [    INFO] [150/422] sub-HK210604/micr/sub-HK210604_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:07,189 [    INFO] [151/422] sub-MG221018/micr/sub-MG221018_sample-slide2section5MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:07,252 [    INFO] [152/422] sub-MG221018/micr/sub-MG221018_sample-slide2section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:07,315 [    INFO] [153/422] sub-MG221018/micr/sub-MG221018_sample-slide2section4MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:07,379 [    INFO] [154/422] sub-MG221018/micr/sub-MG221018_sample-A2injectionsite_BF.json: 1 issue
+2026-12-28 17:25:07,442 [    INFO] [155/422] sub-MG221018/micr/sub-MG221018_sample-slide2section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:07,508 [    INFO] [156/422] sub-MG221018/micr/sub-MG221018_sample-slide2section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:07,571 [    INFO] [157/422] sub-MG221018/micr/sub-MG221018_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:07,637 [    INFO] [158/422] sub-MG221018/micr/sub-MG221018_sample-slide2section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:07,701 [    INFO] [159/422] sub-MG221018/micr/sub-MG221018_sample-slide2section10A2_acq-10x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:07,764 [    INFO] [160/422] sub-MG221018/micr/sub-MG221018_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:07,826 [    INFO] [161/422] sub-MG221018/micr/sub-MG221018_sample-slide2section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:07,887 [    INFO] [162/422] sub-MG221018/micr/sub-MG221018_sample-slide2section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:07,950 [    INFO] [163/422] sub-MG221018/micr/sub-MG221018_sample-slide2section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:08,015 [    INFO] [164/422] sub-MG221018/micr/sub-MG221018_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:08,079 [    INFO] [165/422] sub-MG221018/micr/sub-MG221018_sample-slide2section5MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:08,140 [    INFO] [166/422] sub-MG221018/micr/sub-MG221018_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:08,205 [    INFO] [167/422] sub-MG221018/micr/sub-MG221018_sample-slide2section10A2_acq-10x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:08,270 [    INFO] [168/422] sub-MG221018/micr/sub-MG221018_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:08,334 [    INFO] [169/422] sub-MG221018/micr/sub-MG221018_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:08,397 [    INFO] [170/422] sub-MG221018/micr/sub-MG221018_sample-slide2section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:08,462 [    INFO] [171/422] sub-MG221018/micr/sub-MG221018_sample-slide2section4MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:08,524 [    INFO] [172/422] sub-MG221018/micr/sub-MG221018_sample-A2injectionsite_BF.tif: 16 issues
+2026-12-28 17:25:08,590 [    INFO] [173/422] sub-HK191004/micr/sub-HK191004_sample-section14MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:25:08,660 [    INFO] [174/422] sub-HK191004/micr/sub-HK191004_sample-section9MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:25:08,724 [    INFO] [175/422] sub-HK191004/micr/sub-HK191004_sample-section12MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:25:08,793 [    INFO] [176/422] sub-HK191004/micr/sub-HK191004_sample-section13MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:25:08,857 [    INFO] [177/422] sub-HK191004/micr/sub-HK191004_sample-A2injectionsite_BF.json: 1 issue
+2026-12-28 17:25:08,921 [    INFO] [178/422] sub-HK191004/micr/sub-HK191004_sample-section12MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:25:08,984 [    INFO] [179/422] sub-HK191004/micr/sub-HK191004_sample-section16MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:25:09,046 [    INFO] [180/422] sub-HK191004/micr/sub-HK191004_sample-section11MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:25:09,112 [    INFO] [181/422] sub-HK191004/micr/sub-HK191004_sample-section10MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:25:09,175 [    INFO] [182/422] sub-HK191004/micr/sub-HK191004_sample-section15MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:25:09,240 [    INFO] [183/422] sub-HK191004/micr/sub-HK191004_sample-section13MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:25:09,304 [    INFO] [184/422] sub-HK191004/micr/sub-HK191004_sample-section12A2_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:25:09,368 [    INFO] [185/422] sub-HK191004/micr/sub-HK191004_sample-section15MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:25:09,432 [    INFO] [186/422] sub-HK191004/micr/sub-HK191004_sample-section10MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:25:09,494 [    INFO] [187/422] sub-HK191004/micr/sub-HK191004_sample-section14MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:25:09,559 [    INFO] [188/422] sub-HK191004/micr/sub-HK191004_sample-section8MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:25:09,628 [    INFO] [189/422] sub-HK191004/micr/sub-HK191004_sample-section11MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:25:09,696 [    INFO] [190/422] sub-HK191004/micr/sub-HK191004_sample-A2injectionsite_BF.tif: 16 issues
+2026-12-28 17:25:09,773 [    INFO] [191/422] sub-HK191004/micr/sub-HK191004_sample-section12A2_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:25:09,840 [    INFO] [192/422] sub-HK191004/micr/sub-HK191004_sample-section9MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:25:09,905 [    INFO] [193/422] sub-HK191004/micr/sub-HK191004_sample-section8MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.json: 1 issue
+2026-12-28 17:25:09,969 [    INFO] [194/422] sub-HK191004/micr/sub-HK191004_sample-section16MGN_acq-20x_stain-DAPIandAlexa488andAlexa594_FLUO.tif: 19 issues
+2026-12-28 17:25:10,036 [    INFO] [195/422] sub-MG221018B/micr/sub-MG221018B_sample-slide3section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:10,100 [    INFO] [196/422] sub-MG221018B/micr/sub-MG221018B_sample-slide3section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:10,163 [    INFO] [197/422] sub-MG221018B/micr/sub-MG221018B_sample-slide3section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:10,227 [    INFO] [198/422] sub-MG221018B/micr/sub-MG221018B_sample-slide3section1A1_acq-10x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:10,289 [    INFO] [199/422] sub-MG221018B/micr/sub-MG221018B_sample-slide3section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:10,352 [    INFO] [200/422] sub-MG221018B/micr/sub-MG221018B_sample-slide3section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:10,417 [    INFO] [201/422] sub-MG221018B/micr/sub-MG221018B_sample-slide3section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:10,483 [    INFO] [202/422] sub-MG221018B/micr/sub-MG221018B_sample-slide3section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:10,548 [    INFO] [203/422] sub-MG221018B/micr/sub-MG221018B_sample-slide3section1A1_acq-10x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:10,616 [    INFO] [204/422] sub-MG221018B/micr/sub-MG221018B_sample-slide3section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:10,682 [    INFO] [205/422] sub-MG221018B/micr/sub-MG221018B_sample-slide3section4MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:10,747 [    INFO] [206/422] sub-MG221018B/micr/sub-MG221018B_sample-slide3section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:10,811 [    INFO] [207/422] sub-MG221018B/micr/sub-MG221018B_sample-slide3section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:10,879 [    INFO] [208/422] sub-MG221018B/micr/sub-MG221018B_sample-slide3section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:10,960 [    INFO] [209/422] sub-MG221018B/micr/sub-MG221018B_sample-slide3section4MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:11,024 [    INFO] [210/422] sub-MG221018B/micr/sub-MG221018B_sample-A1injectionsite_BF.json: 1 issue
+2026-12-28 17:25:11,088 [    INFO] [211/422] sub-MG221018B/micr/sub-MG221018B_sample-slide3section5MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:11,152 [    INFO] [212/422] sub-MG221018B/micr/sub-MG221018B_sample-slide3section5MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:11,215 [    INFO] [213/422] sub-MG221018B/micr/sub-MG221018B_sample-slide3section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:11,278 [    INFO] [214/422] sub-MG221018B/micr/sub-MG221018B_sample-A1injectionsite_BF.tif: 16 issues
+2026-12-28 17:25:11,342 [    INFO] [215/422] sub-HK190917B/micr/sub-HK190917B_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:11,405 [    INFO] [216/422] sub-HK190917B/micr/sub-HK190917B_sample-section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:11,472 [    INFO] [217/422] sub-HK190917B/micr/sub-HK190917B_sample-A1injectionsite_BF.json: 1 issue
+2026-12-28 17:25:11,557 [    INFO] [218/422] sub-HK190917B/micr/sub-HK190917B_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:11,624 [    INFO] [219/422] sub-HK190917B/micr/sub-HK190917B_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:11,689 [    INFO] [220/422] sub-HK190917B/micr/sub-HK190917B_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:11,753 [    INFO] [221/422] sub-HK190917B/micr/sub-HK190917B_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:11,816 [    INFO] [222/422] sub-HK190917B/micr/sub-HK190917B_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:11,878 [    INFO] [223/422] sub-HK190917B/micr/sub-HK190917B_sample-section13A1_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:11,941 [    INFO] [224/422] sub-HK190917B/micr/sub-HK190917B_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:12,005 [    INFO] [225/422] sub-HK190917B/micr/sub-HK190917B_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:12,071 [    INFO] [226/422] sub-HK190917B/micr/sub-HK190917B_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:12,132 [    INFO] [227/422] sub-HK190917B/micr/sub-HK190917B_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:12,196 [    INFO] [228/422] sub-HK190917B/micr/sub-HK190917B_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:12,263 [    INFO] [229/422] sub-HK190917B/micr/sub-HK190917B_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:12,333 [    INFO] [230/422] sub-HK190917B/micr/sub-HK190917B_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:12,400 [    INFO] [231/422] sub-HK190917B/micr/sub-HK190917B_sample-section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:12,485 [    INFO] [232/422] sub-HK190917B/micr/sub-HK190917B_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:12,551 [    INFO] [233/422] sub-HK190917B/micr/sub-HK190917B_sample-A1injectionsite_BF.tif: 16 issues
+2026-12-28 17:25:12,614 [    INFO] [234/422] sub-HK190917B/micr/sub-HK190917B_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:12,678 [    INFO] [235/422] sub-HK190917B/micr/sub-HK190917B_sample-section13A1_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:12,741 [    INFO] [236/422] sub-HK190917B/micr/sub-HK190917B_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:12,805 [    INFO] [237/422] sub-HK191006/micr/sub-HK191006_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:12,864 [    INFO] [238/422] sub-HK191006/micr/sub-HK191006_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:12,923 [    INFO] [239/422] sub-HK191006/micr/sub-HK191006_sample-section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:12,983 [    INFO] [240/422] sub-HK191006/micr/sub-HK191006_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:13,046 [    INFO] [241/422] sub-HK191006/micr/sub-HK191006_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:13,111 [    INFO] [242/422] sub-HK191006/micr/sub-HK191006_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:13,171 [    INFO] [243/422] sub-HK191006/micr/sub-HK191006_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:13,235 [    INFO] [244/422] sub-HK191006/micr/sub-HK191006_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:13,298 [    INFO] [245/422] sub-HK191006/micr/sub-HK191006_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:13,363 [    INFO] [246/422] sub-HK191006/micr/sub-HK191006_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:13,426 [    INFO] [247/422] sub-HK191006/micr/sub-HK191006_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:13,488 [    INFO] [248/422] sub-HK191006/micr/sub-HK191006_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:13,548 [    INFO] [249/422] sub-HK191006/micr/sub-HK191006_sample-section9A2_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:13,610 [    INFO] [250/422] sub-HK191006/micr/sub-HK191006_sample-section9A2_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:13,672 [    INFO] [251/422] sub-HK191006/micr/sub-HK191006_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:13,737 [    INFO] [252/422] sub-HK191006/micr/sub-HK191006_sample-section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:13,797 [    INFO] [253/422] sub-HK191006/micr/sub-HK191006_sample-A2injectionsite_BF.json: 1 issue
+2026-12-28 17:25:13,859 [    INFO] [254/422] sub-HK191006/micr/sub-HK191006_sample-A2injectionsite_BF.tif: 16 issues
+2026-12-28 17:25:13,925 [    INFO] [255/422] sub-HK190914/micr/sub-HK190914_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:13,991 [    INFO] [256/422] sub-HK190914/micr/sub-HK190914_sample-section15MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:14,056 [    INFO] [257/422] sub-HK190914/micr/sub-HK190914_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:14,122 [    INFO] [258/422] sub-HK190914/micr/sub-HK190914_sample-section12A2_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:14,188 [    INFO] [259/422] sub-HK190914/micr/sub-HK190914_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:14,249 [    INFO] [260/422] sub-HK190914/micr/sub-HK190914_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:14,312 [    INFO] [261/422] sub-HK190914/micr/sub-HK190914_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:14,372 [    INFO] [262/422] sub-HK190914/micr/sub-HK190914_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:14,433 [    INFO] [263/422] sub-HK190914/micr/sub-HK190914_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:14,494 [    INFO] [264/422] sub-HK190914/micr/sub-HK190914_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:14,555 [    INFO] [265/422] sub-HK190914/micr/sub-HK190914_sample-section15MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:14,616 [    INFO] [266/422] sub-HK190914/micr/sub-HK190914_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:14,680 [    INFO] [267/422] sub-HK190914/micr/sub-HK190914_sample-A2injectionsite_BF.json: 1 issue
+2026-12-28 17:25:14,747 [    INFO] [268/422] sub-HK190914/micr/sub-HK190914_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:14,808 [    INFO] [269/422] sub-HK190914/micr/sub-HK190914_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:14,871 [    INFO] [270/422] sub-HK190914/micr/sub-HK190914_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:14,938 [    INFO] [271/422] sub-HK190914/micr/sub-HK190914_sample-A2injectionsite_BF.tif: 16 issues
+2026-12-28 17:25:15,000 [    INFO] [272/422] sub-HK190914/micr/sub-HK190914_sample-section12A2_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:15,062 [    INFO] [273/422] sub-HK190914/micr/sub-HK190914_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:15,128 [    INFO] [274/422] sub-HK190914/micr/sub-HK190914_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:15,191 [    INFO] [275/422] sub-HK190801/micr/sub-HK190801_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:15,254 [    INFO] [276/422] sub-HK190801/micr/sub-HK190801_sample-section11A2_acq-10x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:15,319 [    INFO] [277/422] sub-HK190801/micr/sub-HK190801_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:15,382 [    INFO] [278/422] sub-HK190801/micr/sub-HK190801_sample-section5MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:15,444 [    INFO] [279/422] sub-HK190801/micr/sub-HK190801_sample-section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:15,505 [    INFO] [280/422] sub-HK190801/micr/sub-HK190801_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:15,568 [    INFO] [281/422] sub-HK190801/micr/sub-HK190801_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:15,634 [    INFO] [282/422] sub-HK190801/micr/sub-HK190801_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:15,704 [    INFO] [283/422] sub-HK190801/micr/sub-HK190801_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:15,770 [    INFO] [284/422] sub-HK190801/micr/sub-HK190801_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:15,831 [    INFO] [285/422] sub-HK190801/micr/sub-HK190801_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:15,894 [    INFO] [286/422] sub-HK190801/micr/sub-HK190801_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:15,956 [    INFO] [287/422] sub-HK190801/micr/sub-HK190801_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:16,019 [    INFO] [288/422] sub-HK190801/micr/sub-HK190801_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:16,083 [    INFO] [289/422] sub-HK190801/micr/sub-HK190801_sample-section15MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:16,148 [    INFO] [290/422] sub-HK190801/micr/sub-HK190801_sample-A2injectionsite_BF.json: 1 issue
+2026-12-28 17:25:16,213 [    INFO] [291/422] sub-HK190801/micr/sub-HK190801_sample-section5MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:16,275 [    INFO] [292/422] sub-HK190801/micr/sub-HK190801_sample-section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:16,345 [    INFO] [293/422] sub-HK190801/micr/sub-HK190801_sample-section11A2_acq-10x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:16,422 [    INFO] [294/422] sub-HK190801/micr/sub-HK190801_sample-A2injectionsite_BF.tif: 16 issues
+2026-12-28 17:25:16,487 [    INFO] [295/422] sub-HK190801/micr/sub-HK190801_sample-section15MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:16,555 [    INFO] [296/422] sub-HK190801/micr/sub-HK190801_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:16,617 [    INFO] [297/422] sub-HK190801/micr/sub-HK190801_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:16,685 [    INFO] [298/422] sub-HK190801/micr/sub-HK190801_sample-section14MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:16,747 [    INFO] [299/422] sub-HK190801/micr/sub-HK190801_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:16,812 [    INFO] [300/422] sub-HK190801/micr/sub-HK190801_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:16,875 [    INFO] [301/422] sub-KO220210/micr/sub-KO220210_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json: 1 issue
+2026-12-28 17:25:16,936 [    INFO] [302/422] sub-KO220210/micr/sub-KO220210_sample-slide2section9MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json: 1 issue
+2026-12-28 17:25:16,996 [    INFO] [303/422] sub-KO220210/micr/sub-KO220210_sample-slide2section7MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json: 1 issue
+2026-12-28 17:25:17,056 [    INFO] [304/422] sub-KO220210/micr/sub-KO220210_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif: 19 issues
+2026-12-28 17:25:17,118 [    INFO] [305/422] sub-KO220210/micr/sub-KO220210_sample-slide2section10MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json: 1 issue
+2026-12-28 17:25:17,180 [    INFO] [306/422] sub-KO220210/micr/sub-KO220210_sample-slide2section5MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif: 19 issues
+2026-12-28 17:25:17,241 [    INFO] [307/422] sub-KO220210/micr/sub-KO220210_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif: 19 issues
+2026-12-28 17:25:17,304 [    INFO] [308/422] sub-KO220210/micr/sub-KO220210_sample-slide2section8MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json: 1 issue
+2026-12-28 17:25:17,368 [    INFO] [309/422] sub-KO220210/micr/sub-KO220210_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json: 1 issue
+2026-12-28 17:25:17,430 [    INFO] [310/422] sub-KO220210/micr/sub-KO220210_sample-slide2section6MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json: 1 issue
+2026-12-28 17:25:17,494 [    INFO] [311/422] sub-KO220210/micr/sub-KO220210_sample-slide2section10MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif: 19 issues
+2026-12-28 17:25:17,554 [    INFO] [312/422] sub-KO220210/micr/sub-KO220210_sample-slide2section8MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif: 19 issues
+2026-12-28 17:25:17,616 [    INFO] [313/422] sub-KO220210/micr/sub-KO220210_sample-slide2section5MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json: 1 issue
+2026-12-28 17:25:17,683 [    INFO] [314/422] sub-KO220210/micr/sub-KO220210_sample-A2injectionsite_BF.json: 1 issue
+2026-12-28 17:25:17,746 [    INFO] [315/422] sub-KO220210/micr/sub-KO220210_sample-slide2section4MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json: 1 issue
+2026-12-28 17:25:17,806 [    INFO] [316/422] sub-KO220210/micr/sub-KO220210_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif: 19 issues
+2026-12-28 17:25:17,868 [    INFO] [317/422] sub-KO220210/micr/sub-KO220210_sample-slide2section11A2_acq-10x_stain-DAPIandAlexa488andtdTomato_FLUO.tif: 19 issues
+2026-12-28 17:25:17,932 [    INFO] [318/422] sub-KO220210/micr/sub-KO220210_sample-slide2section6MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif: 19 issues
+2026-12-28 17:25:17,996 [    INFO] [319/422] sub-KO220210/micr/sub-KO220210_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.json: 1 issue
+2026-12-28 17:25:18,060 [    INFO] [320/422] sub-KO220210/micr/sub-KO220210_sample-slide2section7MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif: 19 issues
+2026-12-28 17:25:18,141 [    INFO] [321/422] sub-KO220210/micr/sub-KO220210_sample-slide2section9MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif: 19 issues
+2026-12-28 17:25:18,203 [    INFO] [322/422] sub-KO220210/micr/sub-KO220210_sample-A2injectionsite_BF.tif: 16 issues
+2026-12-28 17:25:18,268 [    INFO] [323/422] sub-KO220210/micr/sub-KO220210_sample-slide2section4MGN_acq-20x_stain-DAPIandAlexa488andtdTomato_FLUO.tif: 19 issues
+2026-12-28 17:25:18,332 [    INFO] [324/422] sub-KO220210/micr/sub-KO220210_sample-slide2section11A2_acq-10x_stain-DAPIandAlexa488andtdTomato_FLUO.json: 1 issue
+2026-12-28 17:25:18,399 [    INFO] [325/422] sub-HK210603/micr/sub-HK210603_sample-slide1section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:18,462 [    INFO] [326/422] sub-HK210603/micr/sub-HK210603_sample-A2injectionsite_BF.tif: 16 issues
+2026-12-28 17:25:18,523 [    INFO] [327/422] sub-HK210603/micr/sub-HK210603_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:18,584 [    INFO] [328/422] sub-HK210603/micr/sub-HK210603_sample-slide1section6MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:18,648 [    INFO] [329/422] sub-HK210603/micr/sub-HK210603_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:18,713 [    INFO] [330/422] sub-HK210603/micr/sub-HK210603_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:18,776 [    INFO] [331/422] sub-HK210603/micr/sub-HK210603_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:18,836 [    INFO] [332/422] sub-HK210603/micr/sub-HK210603_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:18,895 [    INFO] [333/422] sub-HK210603/micr/sub-HK210603_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:18,957 [    INFO] [334/422] sub-HK210603/micr/sub-HK210603_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:19,021 [    INFO] [335/422] sub-HK210603/micr/sub-HK210603_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:19,084 [    INFO] [336/422] sub-HK210603/micr/sub-HK210603_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:19,147 [    INFO] [337/422] sub-HK210603/micr/sub-HK210603_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:19,208 [    INFO] [338/422] sub-HK210603/micr/sub-HK210603_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:19,273 [    INFO] [339/422] sub-HK210603/micr/sub-HK210603_sample-slide2section1A2_acq-10x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:19,345 [    INFO] [340/422] sub-HK210603/micr/sub-HK210603_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:19,420 [    INFO] [341/422] sub-HK210603/micr/sub-HK210603_sample-A2injectionsite_BF.json: 1 issue
+2026-12-28 17:25:19,486 [    INFO] [342/422] sub-HK210603/micr/sub-HK210603_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:19,547 [    INFO] [343/422] sub-HK210603/micr/sub-HK210603_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:19,609 [    INFO] [344/422] sub-HK210603/micr/sub-HK210603_sample-slide2section1A2_acq-10x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:19,676 [    INFO] [345/422] sub-HK210610/micr/sub-HK210610_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:19,740 [    INFO] [346/422] sub-HK210610/micr/sub-HK210610_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:19,799 [    INFO] [347/422] sub-HK210610/micr/sub-HK210610_sample-A2injectionsite_BF.json: 1 issue
+2026-12-28 17:25:19,858 [    INFO] [348/422] sub-HK210610/micr/sub-HK210610_sample-slide2section1A2_acq-10x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:19,916 [    INFO] [349/422] sub-HK210610/micr/sub-HK210610_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:19,979 [    INFO] [350/422] sub-HK210610/micr/sub-HK210610_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:20,040 [    INFO] [351/422] sub-HK210610/micr/sub-HK210610_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:20,101 [    INFO] [352/422] sub-HK210610/micr/sub-HK210610_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:20,162 [    INFO] [353/422] sub-HK210610/micr/sub-HK210610_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:20,223 [    INFO] [354/422] sub-HK210610/micr/sub-HK210610_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:20,288 [    INFO] [355/422] sub-HK210610/micr/sub-HK210610_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:20,347 [    INFO] [356/422] sub-HK210610/micr/sub-HK210610_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:20,409 [    INFO] [357/422] sub-HK210610/micr/sub-HK210610_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:20,471 [    INFO] [358/422] sub-HK210610/micr/sub-HK210610_sample-A2injectionsite_BF.tif: 16 issues
+2026-12-28 17:25:20,534 [    INFO] [359/422] sub-HK210610/micr/sub-HK210610_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:20,597 [    INFO] [360/422] sub-HK210610/micr/sub-HK210610_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:20,659 [    INFO] [361/422] sub-HK210610/micr/sub-HK210610_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:20,725 [    INFO] [362/422] sub-HK210610/micr/sub-HK210610_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:20,789 [    INFO] [363/422] sub-HK210610/micr/sub-HK210610_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:20,852 [    INFO] [364/422] sub-HK210610/micr/sub-HK210610_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:20,914 [    INFO] [365/422] sub-HK210610/micr/sub-HK210610_sample-slide2section1A2_acq-10x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:20,974 [    INFO] [366/422] sub-HK210610/micr/sub-HK210610_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:21,037 [    INFO] [367/422] sub-DN220323/micr/sub-DN220323_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:21,104 [    INFO] [368/422] sub-DN220323/micr/sub-DN220323_sample-slide2section4MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:21,165 [    INFO] [369/422] sub-DN220323/micr/sub-DN220323_sample-slide1section9A1_acq-10x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:21,232 [    INFO] [370/422] sub-DN220323/micr/sub-DN220323_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:21,294 [    INFO] [371/422] sub-DN220323/micr/sub-DN220323_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:21,370 [    INFO] [372/422] sub-DN220323/micr/sub-DN220323_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:21,444 [    INFO] [373/422] sub-DN220323/micr/sub-DN220323_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:21,506 [    INFO] [374/422] sub-DN220323/micr/sub-DN220323_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:21,570 [    INFO] [375/422] sub-DN220323/micr/sub-DN220323_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:21,630 [    INFO] [376/422] sub-DN220323/micr/sub-DN220323_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:21,695 [    INFO] [377/422] sub-DN220323/micr/sub-DN220323_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:21,758 [    INFO] [378/422] sub-DN220323/micr/sub-DN220323_sample-A1injectionsite_BF.tif: 16 issues
+2026-12-28 17:25:21,821 [    INFO] [379/422] sub-DN220323/micr/sub-DN220323_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:21,884 [    INFO] [380/422] sub-DN220323/micr/sub-DN220323_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:21,948 [    INFO] [381/422] sub-DN220323/micr/sub-DN220323_sample-slide2section3MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:22,008 [    INFO] [382/422] sub-DN220323/micr/sub-DN220323_sample-slide1section9A1_acq-10x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:22,072 [    INFO] [383/422] sub-DN220323/micr/sub-DN220323_sample-slide2section1MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:22,132 [    INFO] [384/422] sub-DN220323/micr/sub-DN220323_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:22,194 [    INFO] [385/422] sub-DN220323/micr/sub-DN220323_sample-slide2section4MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:22,257 [    INFO] [386/422] sub-DN220323/micr/sub-DN220323_sample-A1injectionsite_BF.json: 1 issue
+2026-12-28 17:25:22,322 [    INFO] [387/422] sub-DN220323/micr/sub-DN220323_sample-slide2section2MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:22,384 [    INFO] [388/422] sub-DN220323/micr/sub-DN220323_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:22,452 [    INFO] [389/422] sub-HK191006B/micr/sub-HK191006B_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:22,517 [    INFO] [390/422] sub-HK191006B/micr/sub-HK191006B_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:22,593 [    INFO] [391/422] sub-HK191006B/micr/sub-HK191006B_sample-section12A1_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:22,663 [    INFO] [392/422] sub-HK191006B/micr/sub-HK191006B_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:22,729 [    INFO] [393/422] sub-HK191006B/micr/sub-HK191006B_sample-A1injectionsite_BF.json: 1 issue
+2026-12-28 17:25:22,796 [    INFO] [394/422] sub-HK191006B/micr/sub-HK191006B_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:22,859 [    INFO] [395/422] sub-HK191006B/micr/sub-HK191006B_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:22,923 [    INFO] [396/422] sub-HK191006B/micr/sub-HK191006B_sample-A1injectionsite_BF.tif: 16 issues
+2026-12-28 17:25:22,992 [    INFO] [397/422] sub-HK191006B/micr/sub-HK191006B_sample-section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:23,057 [    INFO] [398/422] sub-HK191006B/micr/sub-HK191006B_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:23,125 [    INFO] [399/422] sub-HK191006B/micr/sub-HK191006B_sample-section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:23,190 [    INFO] [400/422] sub-HK191006B/micr/sub-HK191006B_sample-section13MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:23,251 [    INFO] [401/422] sub-HK191006B/micr/sub-HK191006B_sample-section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:23,317 [    INFO] [402/422] sub-HK191006B/micr/sub-HK191006B_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:23,382 [    INFO] [403/422] sub-HK191006B/micr/sub-HK191006B_sample-section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:23,445 [    INFO] [404/422] sub-HK191006B/micr/sub-HK191006B_sample-section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:23,507 [    INFO] [405/422] sub-HK191006B/micr/sub-HK191006B_sample-section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:23,570 [    INFO] [406/422] sub-HK191006B/micr/sub-HK191006B_sample-section12A1_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:23,634 [    INFO] [407/422] sub-DN220324/micr/sub-DN220324_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:23,702 [    INFO] [408/422] sub-DN220324/micr/sub-DN220324_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:23,767 [    INFO] [409/422] sub-DN220324/micr/sub-DN220324_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:23,829 [    INFO] [410/422] sub-DN220324/micr/sub-DN220324_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:23,893 [    INFO] [411/422] sub-DN220324/micr/sub-DN220324_sample-slide1section11MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:23,956 [    INFO] [412/422] sub-DN220324/micr/sub-DN220324_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:24,018 [    INFO] [413/422] sub-DN220324/micr/sub-DN220324_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:24,080 [    INFO] [414/422] sub-DN220324/micr/sub-DN220324_sample-slide1section12MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:24,144 [    INFO] [415/422] sub-DN220324/micr/sub-DN220324_sample-A2injectionsite_BF.json: 1 issue
+2026-12-28 17:25:24,207 [    INFO] [416/422] sub-DN220324/micr/sub-DN220324_sample-slide1section12A2_acq-10x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:24,268 [    INFO] [417/422] sub-DN220324/micr/sub-DN220324_sample-slide1section10MGN_acq-20x_stain-DAPIandAlexa488_FLUO.tif: 19 issues
+2026-12-28 17:25:24,331 [    INFO] [418/422] sub-DN220324/micr/sub-DN220324_sample-slide1section9MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:24,394 [    INFO] [419/422] sub-DN220324/micr/sub-DN220324_sample-A2injectionsite_BF.tif: 16 issues
+2026-12-28 17:25:24,459 [    INFO] [420/422] sub-DN220324/micr/sub-DN220324_sample-slide1section8MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:24,522 [    INFO] [421/422] sub-DN220324/micr/sub-DN220324_sample-slide1section7MGN_acq-20x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:24,584 [    INFO] [422/422] sub-DN220324/micr/sub-DN220324_sample-slide1section12A2_acq-10x_stain-DAPIandAlexa488_FLUO.json: 1 issue
+2026-12-28 17:25:24,636 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 4560
+By severity:
+  ERROR: 633
+  HINT: 3505
+  INFO: 422
+By validator:
+  bids-validator-deno: 4137
+  dandi: 423
+By standard:
+  BIDS: 4137
+  DANDI-LAYOUT: 423
+2026-12-28 17:25:24,639 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.28-17.24.54Z-3854.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-28 17:25:25,417 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.28-17.25.25Z-21868.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001344/001344/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001344/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-28T17:25:30+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001344 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001344 --output ./derivatives bash './code/run.sh' '.' '001344' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001344/draft/dandiset.yaml?versionId=19AWRQqFSqlPYDhhmfERVvgJDLOaddXd'
+Log files location: ./logs/duct_
+Wall Clock Time: 41.149 sec
+Memory Peak Usage (RSS): 617.0 MB
+Memory Average Usage (RSS): 298.5 MB
+Virtual Memory Peak Usage (VSZ): 1.1 TB
+Virtual Memory Average Usage (VSZ): 244.7 GB
+Memory Peak Percentage: 3.50%
+Memory Average Percentage: 1.57%
+CPU Peak Usage: 420.30%
+Average CPU Usage: 57.57%
+
